@@ -1,0 +1,121 @@
+f = open("turkmenistan.txt")
+print(f.read())
+
+f = open("turkmenistan.txt",'r')
+print(f.read())
+
+f = open("turkmenistan.txt",'r',encoding='utf-8')
+print(f.read())
+
+with open("turkmenistan.txt","a") as f:
+  f.write("burak")
+
+with open("turkmenistan.txt","w") as f:
+  f.write("nasiba")
+  try:
+      f = open("turkmen.txt","x")
+  except:
+      print('böyle bir dosya mevcut başka bir isim dene')
+
+      isimler=('eren','nasiba','guncha','gulsenem','ırmak')
+       for isim in isimler:
+           print(isim)
+
+_________________________________________________________________________
+
+thisdict = {
+  'isim': "Guncha",
+  'yas': 20,
+  'cinsiyet': "kadın",
+'dogum yeri': "Turkmenistan"
+}
+for i in thisdict.values():
+    print(i)
+
+    print(thisdict['yas'])
+
+_________________________________________________________________________
+
+ogrenciler=[{
+  'isim': "Guncha",
+  'yas': 19,
+  'cinsiyet': "kadın",
+'dogum yeri': "Turkmenistan"
+},
+{
+  'isim': "Nasiba",
+  'yas': 25,
+  'cinsiyet': "kadın",
+'dogum yeri': "Turkmenistan"
+},
+{
+  'isim': "Gulsenem",
+  'yas': 19,
+  'cinsiyet': "kadın",
+'dogum yeri': "Turkmenistan"
+},
+{
+  'isim': "Hurlika",
+  'yas': 23,
+  'cinsiyet': "kadın",
+'dogum yeri': "Turkmenistan"
+},
+{
+  'isim': "Efe",
+  'yas': 22,
+  'cinsiyet': "erkek",
+'dogum yeri': "Turkiye"
+}]
+
+__________________________________________________________________________
+
+from abc import *
+for i in ogrenciler:
+    print(i)
+
+    for ogrenci in ogrenciler:
+        if ogrenci["yas"]<20:
+            print(ogrenci)
+
+_____________________________________________________________________
+
+from trc import *
+sayac=0
+for bilgi in bilgiler:
+    sayac+=1
+    try:
+        print(bilgi['status'])
+    except:
+        pass
+        print(sayac)
+
+____________________________________________________________________________
+
+from abc import *
+for i in ogrenciler:
+    if i['yas']<20:
+        print(i)
+        print(i['yas'])
+        #thisdict['yas']
+
+        from abc import *
+        for i in ogrenciler:
+        if i['cinsiyet']=="kadın":
+            print(i)
+
+        from abc import *
+        for i in ogrenciler:
+            if i['cinsiyet']=="kadın" and i['yas']<20:
+                print(i)
+
+                from abc import *
+                s=''
+                for i in ogrenciler:
+                    if i['cinsiyet'] == "kadın" and i['yas'] < 20:
+                        s=i
+                        print(s)
+                        print(type(s))
+                        s=str(s)
+                        print(type(s))
+                        with open("turkmenistan.txt", "w",encoding='utf-8') as f:
+                            f.write(s)
